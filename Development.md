@@ -14,6 +14,6 @@ The [Next Release](https://github.com/Pattern-Projects/volunteer-fsf-project/pro
 [MVP 0.1.0](https://github.com/Pattern-Projects/volunteer-fsf-project/releases/tag/0.1.0)
 
 # Projects
-[Camps](https://github.com/Pattern-Projects/volunteer-fsf-project/projects/4)
-[Design](https://github.com/Pattern-Projects/volunteer-fsf-project/projects/2)
-[Project Planning](https://github.com/Pattern-Projects/volunteer-fsf-project/projects/1)
+[Camps](https://github.com/Pattern-Projects/volunteer-fsf-project/projects/4)  
+[Design](https://github.com/Pattern-Projects/volunteer-fsf-project/projects/2)  
+[Project Planning](https://github.com/Pattern-Projects/volunteer-fsf-project/projects/1)  
