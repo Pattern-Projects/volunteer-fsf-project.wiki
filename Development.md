@@ -11,8 +11,9 @@ At this point a new release of the project is made.
 The [Next Release](https://github.com/Pattern-Projects/volunteer-fsf-project/projects/3) project was used on a cycle to create a systematic approach to development. This ensured that all steps were met before continuing to the next stage of development or the next project release.
 
 # Releases
-[MVP 0.1.0](https://github.com/Pattern-Projects/volunteer-fsf-project/releases/tag/0.1.0)
-[Camps 0.2.1](https://github.com/Pattern-Projects/volunteer-fsf-project/releases/tag/0.2.1)
+[MVP 0.1.0](https://github.com/Pattern-Projects/volunteer-fsf-project/releases/tag/0.1.0)  
+[Camps 0.2.1](https://github.com/Pattern-Projects/volunteer-fsf-project/releases/tag/0.2.1)  
+[Camps 0.3.0](https://github.com/Pattern-Projects/volunteer-fsf-project/releases/tag/0.3.0)  
 
 # Projects
 [Camps](https://github.com/Pattern-Projects/volunteer-fsf-project/projects/4)  
