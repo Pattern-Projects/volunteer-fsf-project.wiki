@@ -15,6 +15,7 @@ The [Next Release](https://github.com/Pattern-Projects/volunteer-fsf-project/pro
 [Camps 0.2.1](https://github.com/Pattern-Projects/volunteer-fsf-project/releases/tag/0.2.1)  
 [Authentication 0.3.0](https://github.com/Pattern-Projects/volunteer-fsf-project/releases/tag/0.3.0)  
 [Search 0.4.0](https://github.com/Pattern-Projects/volunteer-fsf-project/releases/tag/0.4.0)  
+[Payments 0.5.0](https://github.com/Pattern-Projects/volunteer-fsf-project/releases/tag/0.5.0)  
 
 # Projects
 [Camps](https://github.com/Pattern-Projects/volunteer-fsf-project/projects/4)  
